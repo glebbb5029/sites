@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="GlebusTea">
+  <title>GlebusTea</title>
+  <defs>
+    <clipPath id="gt-cup">
+      <path d="M26.5 47.5h47l-4.6 36.2a6.6 6.6 0 0 1-6.6 6.1H37.7a6.6 6.6 0 0 1-6.6-6.1Z"/>
+    </clipPath>
+  </defs>
+  <circle cx="50" cy="50" r="47.5" fill="#fff9fd" stroke="#a02b73" stroke-width="3"/>
+  <rect x="61.5" y="13" width="8" height="31" rx="4" fill="#a9ebdf" stroke="#a02b73" stroke-width="3" transform="rotate(14 65.5 28.5)"/>
+  <g clip-path="url(#gt-cup)">
+    <rect x="20" y="54" width="60" height="42" fill="#a9ebdf"/>
+  </g>
+  <rect x="23" y="38.5" width="54" height="9.5" rx="4" fill="#fff9fd" stroke="#a02b73" stroke-width="3"/>
+  <path d="M26.5 47.5h47l-4.6 36.2a6.6 6.6 0 0 1-6.6 6.1H37.7a6.6 6.6 0 0 1-6.6-6.1Z" fill="none" stroke="#a02b73" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#a02b73">
+    <circle cx="52.4" cy="57.9" r="4.2"/>
+    <circle cx="44.3" cy="58.4" r="4.2"/>
+    <circle cx="38.1" cy="63.4" r="4.2"/>
+    <circle cx="36" cy="71.2" r="4.2"/>
+    <circle cx="38.9" cy="78.7" r="4.2"/>
+    <circle cx="45.6" cy="83.1" r="4.2"/>
+    <circle cx="53.7" cy="82.6" r="4.2"/>
+    <circle cx="59.9" cy="77.6" r="4.2"/>
+    <circle cx="62" cy="69.8" r="4.2"/>
+    <circle cx="55.5" cy="70.2" r="4.2"/>
+    <circle cx="50.2" cy="70.4" r="4.2"/>
+  </g>
+</svg>
