@@ -1,4 +1,4 @@
-:HL["/GlebusTea/_next/static/chunks/36goktku1x66z.css","style"]
+:HL["/GlebusTea/_next/static/chunks/0sw0kr7yu2p95.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"BEb1yCHaZ7LMkZg6G1Cas","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"cWu5OeJtzQhjB1kH0xxzd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
